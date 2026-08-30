@@ -1,7 +1,7 @@
 /* Service worker del Anotador Puerto Pirata.
    Guarda la app en el telefono para que abra sin internet.
    Sube la version cuando cambies index.html para forzar la actualizacion. */
-var CACHE = 'anotador-pp-v1';
+var CACHE = 'anotador-pp-v2';
 var ARCHIVOS = ['./', './index.html', './manifest.json', './robots.txt', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {

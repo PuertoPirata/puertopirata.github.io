@@ -874,7 +874,7 @@ window.addEventListener('beforeunload',function(){save()});
 S=load()||newGame();
 if(!S.lu)S.lu={A:{},B:{}};
 if(!S.logo)S.logo={A:null,B:null};
-probeLogoFile();
+/* logo del club incrustado: no se busca logo.png */
 applyPhotos();
 applyNumbers();
 (function(){try{var l=document.createElement('link');l.rel='icon';l.href=CLUB_LOGO;document.head.appendChild(l)}catch(e){}})();
